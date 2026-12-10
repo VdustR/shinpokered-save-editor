@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.7.6](https://github.com/VdustR/shinpokered-save-editor/compare/v1.7.5...v1.7.6) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** update glob for the Workbox precache build ([#80](https://github.com/VdustR/shinpokered-save-editor/issues/80)) ([fae49fb](https://github.com/VdustR/shinpokered-save-editor/commit/fae49fbf420e9237833f06f2a349ed691e76ceb9))
+
 ## [1.7.5](https://github.com/VdustR/shinpokered-save-editor/compare/v1.7.4...v1.7.5) (2026-12-09)
 
 
